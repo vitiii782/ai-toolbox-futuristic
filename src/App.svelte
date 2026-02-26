@@ -11,6 +11,7 @@
   import Translator from "./lib/components/tools/Translator.svelte";
   import ImageAnalyzer from "./lib/components/tools/ImageAnalyzer.svelte";
   import TextToVideo from "./lib/components/tools/TextToVideo.svelte";
+  import Settings from "./lib/components/Settings.svelte";
 
   let currentRoute = "/";
   let isSidebarOpen = true;
@@ -48,6 +49,8 @@
       <ImageAnalyzer />
     {:else if currentRoute === "/text-to-video"}
       <TextToVideo />
+    {:else if currentRoute === "/settings"}
+      <Settings />
     {:else}
       <p>Select a tool from the sidebar.</p>
     {/if}

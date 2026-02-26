@@ -12,6 +12,7 @@
     { name: "Text Summarizer", path: "/summarizer" },
     { name: "Code Formatter", path: "/code" },
     { name: "Translator", path: "/translator" },
+    { name: "Settings", path: "/settings" },
   ];
 
   function handleNavigate(path: string) {
